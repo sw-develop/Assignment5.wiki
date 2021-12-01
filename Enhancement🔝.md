@@ -341,3 +341,5 @@
 
 </div>
 </details>
+
+- Limit-Offset과 Cursor Pagination의 성능 차이점 테스트 해보기 (많은 데이터가 존재할 경우)
